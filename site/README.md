@@ -40,8 +40,8 @@ Latest workflow attempt: [49418307496, attempt 1](https://github.com/documentdb/
 
 | Client / DocumentDB | Profile | Evidence | Verified cases | Last conclusive | Latest attempt | Attempted at | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5.2.0 / v0.117-0 | java21-linux-x64-spring-data | Working | 17/17 | 2026-12-14 23:21:30 UTC | Working | 2026-12-14 23:21:30 UTC | [Run](https://github.com/documentdb/documentdb-playground/actions/runs/49418307496/attempts/1) |
-| 5.2.0 / v1.2-0 | java21-linux-x64-spring-data | Working | 17/17 | 2026-12-14 23:21:31 UTC | Working | 2026-12-14 23:21:31 UTC | [Run](https://github.com/documentdb/documentdb-playground/actions/runs/49418307496/attempts/1) |
+| 5.2.0 / v0.117-0 | java21-linux-x64-spring-data | Stale | 17/17 | 2026-12-14 23:21:30 UTC | Working | 2026-12-14 23:21:30 UTC | [Run](https://github.com/documentdb/documentdb-playground/actions/runs/49418307496/attempts/1) |
+| 5.2.0 / v1.2-0 | java21-linux-x64-spring-data | Stale | 17/17 | 2026-12-14 23:21:31 UTC | Working | 2026-12-14 23:21:31 UTC | [Run](https://github.com/documentdb/documentdb-playground/actions/runs/49418307496/attempts/1) |
 
 Timestamps describe executions, not dashboard refreshes. Intentional-failure demonstrations are excluded. Freshness follows the registry and execution-input digests.
 
